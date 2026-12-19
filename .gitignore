@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+data/processed/cleaned_data_analyst_jobs_india.csv
+data/processed/final_cleaned_jobs.csv
