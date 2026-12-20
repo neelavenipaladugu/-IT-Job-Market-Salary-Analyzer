@@ -173,7 +173,6 @@ Python | Data Analytics | Pandas | NumPy | Data Visualization
 
 
 ## 📸 Dashboard Visualizations
-
 ![Top Job Locations](screenshots/top_job_locations.png)
 
 ![Salary Distribution](screenshots/salary_distribution.png)
@@ -181,4 +180,5 @@ Python | Data Analytics | Pandas | NumPy | Data Visualization
 ![Top Hiring Companies](screenshots/top_hiring_companies.png)
 
 ![Experience Requirements](screenshots/experience_requirements.png)
+
 
