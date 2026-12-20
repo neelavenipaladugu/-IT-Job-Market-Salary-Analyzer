@@ -156,3 +156,17 @@ Python | Data Analytics | Pandas | NumPy | Data Visualization
 ---
 
 ⭐ If you find this project useful, consider giving the repository a star!
+
+## 📸 Dashboard Visualizations
+
+### 1. Top 10 Job Locations
+![Top Job Locations](screenshots/top_job_locations.png)
+
+### 2. Salary Distribution
+![Salary Distribution](screenshots/salary_distribution.png)
+
+### 3. Top 10 Hiring Companies
+![Top Hiring Companies](screenshots/top_hiring_companies.png)
+
+### 4. Experience Requirements
+![Experience Requirements](screenshots/experience_requirements.png)
