@@ -91,40 +91,33 @@ India-Data-Analyst-Job-Market-Analysis/
 
 ## ⚙️ Installation and Setup
 
-### 1. Clone the repository
 
+### 1. Clone the repository
 ```bash
 git clone https://github.com/neelavenipaladugu/-IT-Job-Market-Salary-Analyzer.git
 ```
 
 ### 2. Navigate to the project folder
-
 ```bash
 cd -IT-Job-Market-Salary-Analyzer
 ```
 
 ### 3. Create a virtual environment
-
 ```bash
 python -m venv venv
 ```
 
 ### 4. Activate the virtual environment
-
-Windows:
-
 ```bash
 venv\Scripts\activate
 ```
 
 ### 5. Install required libraries
-
 ```bash
 pip install -r requirements.txt
 ```
 
-### 6. Run the Streamlit dashboard
-
+### 6. Run the dashboard
 ```bash
 streamlit run dashboard/app.py
 ```
@@ -156,6 +149,7 @@ Python | Data Analytics | Pandas | NumPy | Data Visualization
 ---
 
 ⭐ If you find this project useful, consider giving the repository a star!
+
 
 ## 📸 Dashboard Visualizations
 
