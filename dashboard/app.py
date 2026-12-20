@@ -20,11 +20,10 @@ import pandas as pd
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 
-DATA_PATH = BASE_DIR / "data" / "processed" / "data_analyst_skills.csv"
+DATA_PATH = BASE_DIR / "data" / "processed" / "final_cleaned_jobs.csv"
 
 df = pd.read_csv(DATA_PATH)
-st.write("Dataset Columns:", df.columns.tolist())
-st.write(df.head())
+
 
 # Sidebar
 st.sidebar.header("Dashboard Filters")
